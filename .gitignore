@@ -107,6 +107,7 @@ dist
 # SST Setup
 .sst
 .build
+sst-env.d.ts
 
 # OS generated files
 .DS_Store
